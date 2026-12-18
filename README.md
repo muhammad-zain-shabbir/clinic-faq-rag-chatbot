@@ -23,6 +23,7 @@ The pattern is the same everywhere: a missed call often means a lost customer, a
 A simple assistant that answers common questions instantly, at any hour, using only the business's own information. It uses RAG (retrieval-augmented generation) so that answers come from real documents instead of the model's guesses. If the answer is not in the documents, it says so and points the customer to the front desk.
 
 This demo uses a made-up neighborhood dental clinic and general logistics questions only. It does not give medical advice.
+Screenshot 2026-12-18 012534.png
 
 ## How it works
 
